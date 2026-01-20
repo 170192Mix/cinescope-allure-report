@@ -1,0 +1,184 @@
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403] (setup)[0m
+curl -X POST 'https://auth.dev-cinescope.coconutqa.ru/login' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Content-Length: 53' \
+-d '{"email": "api1@gmail.com", "password": "asdqwe123Q"}' 
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m201[0m
+	DATA:
+{
+    "user": {
+        "id": "a76b8bf9-af13-45bb-b200-b9db86db26d3",
+        "email": "api1@gmail.com",
+        "fullName": "Админ Кокосовый Куа",
+        "roles": [
+            "USER",
+            "ADMIN",
+            "SUPER_ADMIN"
+        ]
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NmI4YmY5LWFmMTMtNDViYi1iMjAwLWI5ZGI4NmRiMjZkMyIsImVtYWlsIjoiYXBpMUBnbWFpbC5jb20iLCJyb2xlcyI6WyJVU0VSIiwiQURNSU4iLCJTVVBFUl9BRE1JTiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc2LCJleHAiOjE3Njg2NDE3NzZ9.cG-F8OXFmpFIUdKXJ-tPYWkNDg1Ai0HsYz31jPdifpY",
+    "refreshToken": "bdc7c216-c726-4a49-b9e4-b915011ff582",
+    "expiresIn": 1768641776140
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403] (setup)[0m
+curl -X POST 'https://api.dev-cinescope.coconutqa.ru/movies' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NmI4YmY5LWFmMTMtNDViYi1iMjAwLWI5ZGI4NmRiMjZkMyIsImVtYWlsIjoiYXBpMUBnbWFpbC5jb20iLCJyb2xlcyI6WyJVU0VSIiwiQURNSU4iLCJTVVBFUl9BRE1JTiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc2LCJleHAiOjE3Njg2NDE3NzZ9.cG-F8OXFmpFIUdKXJ-tPYWkNDg1Ai0HsYz31jPdifpY' \
+-H 'Cookie: refresh_token=bdc7c216-c726-4a49-b9e4-b915011ff582' \
+-H 'Content-Length: 172' \
+-d '{"name": "Test movie Beverly Bell", "imageUrl": "https://example.com/img.png", "price": 100, "description": "delete me", "location": "MSK", "published": true, "genreId": 1}' 
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m201[0m
+	DATA:
+{
+    "id": 10107,
+    "name": "Test movie Beverly Bell",
+    "price": 100,
+    "description": "delete me",
+    "imageUrl": "https://example.com/img.png",
+    "location": "MSK",
+    "published": true,
+    "rating": 0,
+    "genreId": 1,
+    "createdAt": "2026-01-17T08:52:56.863Z",
+    "genre": {
+        "name": "Драма"
+    }
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403][0m
+curl -X POST 'https://auth.dev-cinescope.coconutqa.ru/user' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NmI4YmY5LWFmMTMtNDViYi1iMjAwLWI5ZGI4NmRiMjZkMyIsImVtYWlsIjoiYXBpMUBnbWFpbC5jb20iLCJyb2xlcyI6WyJVU0VSIiwiQURNSU4iLCJTVVBFUl9BRE1JTiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc2LCJleHAiOjE3Njg2NDE3NzZ9.cG-F8OXFmpFIUdKXJ-tPYWkNDg1Ai0HsYz31jPdifpY' \
+-H 'Cookie: refresh_token=bdc7c216-c726-4a49-b9e4-b915011ff582; refresh_token=bdc7c216-c726-4a49-b9e4-b915011ff582' \
+-H 'Content-Length: 175' \
+-d '{"email": "kekw1yciyuf@gmail.com", "fullName": "Benjamin Garcia", "password": "Aa123456@", "passwordRepeat": "Aa123456@", "roles": ["USER"], "verified": true, "banned": false}' 
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m201[0m
+	DATA:
+{
+    "id": "13ab00b1-7c46-4649-80ab-63a767d35315",
+    "email": "kekw1yciyuf@gmail.com",
+    "fullName": "Benjamin Garcia",
+    "verified": true,
+    "roles": [
+        "USER"
+    ],
+    "createdAt": "2026-01-17T08:52:57.135Z"
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403][0m
+curl -X POST 'https://auth.dev-cinescope.coconutqa.ru/login' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Content-Length: 59' \
+-d '{"email": "kekw1yciyuf@gmail.com", "password": "Aa123456@"}' 
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m201[0m
+	DATA:
+{
+    "user": {
+        "id": "13ab00b1-7c46-4649-80ab-63a767d35315",
+        "email": "kekw1yciyuf@gmail.com",
+        "fullName": "Benjamin Garcia",
+        "roles": [
+            "USER"
+        ]
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEzYWIwMGIxLTdjNDYtNDY0OS04MGFiLTYzYTc2N2QzNTMxNSIsImVtYWlsIjoia2VrdzF5Y2l5dWZAZ21haWwuY29tIiwicm9sZXMiOlsiVVNFUiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc4LCJleHAiOjE3Njg2NDE3Nzh9.FyDzO-IG9_vScH0hqtaX7uQmyMH-UttmaybWCN6CF88",
+    "refreshToken": "42c2a9ab-8a07-4a37-9d66-d61b1f9c7225",
+    "expiresIn": 1768641778046
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403][0m
+curl -X DELETE 'https://api.dev-cinescope.coconutqa.ru/movies/10107' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEzYWIwMGIxLTdjNDYtNDY0OS04MGFiLTYzYTc2N2QzNTMxNSIsImVtYWlsIjoia2VrdzF5Y2l5dWZAZ21haWwuY29tIiwicm9sZXMiOlsiVVNFUiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc4LCJleHAiOjE3Njg2NDE3Nzh9.FyDzO-IG9_vScH0hqtaX7uQmyMH-UttmaybWCN6CF88' \
+-H 'Cookie: refresh_token=42c2a9ab-8a07-4a37-9d66-d61b1f9c7225' \
+-H 'Content-Length: 0' \
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:95 	STATUS_CODE: [31m403[0m
+	DATA: [31m{
+    "message": "Forbidden resource",
+    "error": "Forbidden",
+    "statusCode": 403
+}[0m
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_allure_example.py::test_delete_movie_with_allure[common_user-403][0m
+curl -X GET 'https://api.dev-cinescope.coconutqa.ru/movies/10107' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NmI4YmY5LWFmMTMtNDViYi1iMjAwLWI5ZGI4NmRiMjZkMyIsImVtYWlsIjoiYXBpMUBnbWFpbC5jb20iLCJyb2xlcyI6WyJVU0VSIiwiQURNSU4iLCJTVVBFUl9BRE1JTiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4NjM5OTc2LCJleHAiOjE3Njg2NDE3NzZ9.cG-F8OXFmpFIUdKXJ-tPYWkNDg1Ai0HsYz31jPdifpY' \
+-H 'Cookie: refresh_token=bdc7c216-c726-4a49-b9e4-b915011ff582' \
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m200[0m
+	DATA:
+{
+    "id": 10107,
+    "name": "Test movie Beverly Bell",
+    "price": 100,
+    "description": "delete me",
+    "imageUrl": "https://example.com/img.png",
+    "location": "MSK",
+    "published": true,
+    "rating": 0,
+    "genreId": 1,
+    "createdAt": "2026-01-17T08:52:56.863Z",
+    "reviews": [],
+    "genre": {
+        "name": "Драма"
+    }
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================

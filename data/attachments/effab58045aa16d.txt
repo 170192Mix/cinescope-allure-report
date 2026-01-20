@@ -1,0 +1,32 @@
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:75 
+======================================== REQUEST ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:76 [32mpytest tests/test_api/test_login_as_admin.py::TestLoginAsAdmin::test_login_and_create_movie[0m
+curl -X POST 'https://auth.dev-cinescope.coconutqa.ru/login' \
+-H 'User-Agent: python-requests/2.32.5' \
+-H 'Accept-Encoding: gzip, deflate' \
+-H 'Accept: application/json' \
+-H 'Connection: keep-alive' \
+-H 'Content-Type: application/json' \
+-H 'Content-Length: 53' \
+-d '{"email": "api1@gmail.com", "password": "asdqwe123Q"}' 
+
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:93 
+======================================== RESPONSE ========================================
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:100 	STATUS_CODE: [32m201[0m
+	DATA:
+{
+    "user": {
+        "id": "a76b8bf9-af13-45bb-b200-b9db86db26d3",
+        "email": "api1@gmail.com",
+        "fullName": "Админ Кокосовый Куа",
+        "roles": [
+            "USER",
+            "ADMIN",
+            "SUPER_ADMIN"
+        ]
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NmI4YmY5LWFmMTMtNDViYi1iMjAwLWI5ZGI4NmRiMjZkMyIsImVtYWlsIjoiYXBpMUBnbWFpbC5jb20iLCJyb2xlcyI6WyJVU0VSIiwiQURNSU4iLCJTVVBFUl9BRE1JTiJdLCJ2ZXJpZmllZCI6dHJ1ZSwiaWF0IjoxNzY4ODQwMTQzLCJleHAiOjE3Njg4NDE5NDN9.hvV5x4bcoMmo7bc3JaZbz-8j9gblYVNzVlmajWet0XE",
+    "refreshToken": "2f136388-dd6d-4292-9a00-f2598ccddab9",
+    "expiresIn": 1768841943750
+}
+[32mINFO    [0m custom_requester.custom_requester:custom_requester.py:104 ================================================================================

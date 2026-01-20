@@ -1,0 +1,39 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","195","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-17","passed","2026-01-17","","test_allure_example","",""
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","2026","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-17","passed","2026-01-17","","test_allure_example","",""
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","2147","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-19","passed","2026-01-19","","test_movies_delete_roles","",""
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","2018","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-17","passed","2026-01-17","","test_allure_example","",""
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","2212","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-19","passed","2026-01-19","","test_movies_delete_roles","",""
+"
+Задача:
+1) Логин под админом
+2) Достать accessToken из ответа и положить в переменную token
+3) Обновить заголовки session: Authorization = Bearer {token}
+4) Создать фильм через MoviesApi.create_movie()
+5) Проверить asserts как в тест-кейсе на создание фильма
+","1187","test_login_and_create_movie","tests.test_api","2026-01-19","skipped","2026-01-19","TestLoginAsAdmin","test_login_as_admin","",""
+"
+Проверяем, что:
+- SUPER_ADMIN может удалить фильм
+- ADMIN и USER получают 403
+","343","Удаление фильма доступно только SUPER_ADMIN","tests.test_api","2026-01-19","passed","2026-01-19","","test_movies_delete_roles","",""
